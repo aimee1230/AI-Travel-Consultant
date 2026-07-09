@@ -1,0 +1,37 @@
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Virtual Environments
+travelvenv/
+
+# Environment Variables
+.env
+.env.*
+!.env.example
+
+# IDE
+.vscode/
+.idea/
+
+# macOS
+.DS_Store
+
+# logs
+*.log
+logs/
+
+# langgraph
+.langgraph_api/
+
+# langsmith
+.langsmith/
+
+# database
+*.db
+*.sqlite
+*.sqlite3
+
+# docker
+docker-data/
